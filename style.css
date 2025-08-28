@@ -1,0 +1,86 @@
+/* Algemene styling */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #000000;
+  color: #e0e0ff;
+  text-align: center;
+}
+
+header {
+  background: linear-gradient(to bottom, #000000, #000000);
+}
+
+.logo {
+  max-width: 400px; /* maak groter dan de oorspronkelijke 180px */
+  width: 100%;      /* zorgt dat het schaalt binnen de container */
+  height: auto;     /* behoud de juiste verhoudingen */
+  margin-bottom: 20px;
+}
+
+h1 {
+  font-size: 3rem;
+  margin: 10px 0;
+  color: #9bbcff;
+  letter-spacing: 3px;
+}
+
+section {
+  padding: 60px 20px;
+  max-width: 1000px;
+  margin: auto;
+}
+
+h2 {
+  color: #9bbcff;
+  margin-bottom: 20px;
+  font-size: 2rem;
+}
+
+p {
+  font-size: 1.1rem;
+  line-height: 1.6;
+  max-width: 800px;
+  margin: auto;
+}
+
+/* Hero Afbeelding */
+.hero-img {
+  width: 320px;
+  border-radius: 10px;
+  box-shadow: 0 0 20px rgba(155,188,255,0.7);
+  margin-top: 20px;
+}
+
+/* Powers sectie */
+.powers {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin-top: 30px;
+}
+
+.power {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(155,188,255,0.3);
+  border-radius: 8px;
+  padding: 20px;
+  margin: 10px;
+  width: 250px;
+  box-shadow: 0 0 15px rgba(155,188,255,0.2);
+  transition: transform 0.3s ease;
+}
+
+.power:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 25px rgba(155,188,255,0.5);
+}
+
+/* Footer */
+footer {
+  background-color: #08080c;
+  color: #9bbcff;
+  padding: 20px;
+  margin-top: 50px;
+  font-size: 0.9rem;
+}
